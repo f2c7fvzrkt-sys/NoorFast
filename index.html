@@ -1,248 +1,55 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>NoorFast — Streaks Mockup</title>
+<html lang="en"><head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NoorFast — GitHub Mockup Viewer</title>
 <style>
-:root{--deep:#0b3a2b;--deep-700:#082e22;--teal:#1bc9c2;--bg:#f3f7f5;--card:#fff;--muted:#5d6c66;--radius:16px;--shadow:0 10px 28px rgba(3,27,20,.12)}
-*{box-sizing:border-box}html,body{margin:0;background:var(--bg);font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:#0a0e0d}
-.phone{width:414px;max-width:100vw;height:820px;margin:22px auto;border:10px solid #0f0f0f;border-radius:34px;box-shadow:0 20px 44px rgba(0,0,0,.16);overflow:hidden;background:var(--bg);position:relative}
-.appbar{height:52px;display:flex;align-items:center;justify-content:center;background:var(--deep);color:#fff;font-weight:800;letter-spacing:.2px}
-.screen{position:absolute;inset:52px 0 74px 0;padding:16px;overflow:auto;display:none}.screen.active{display:block}
-.title{font-size:22px;font-weight:800;color:var(--deep-700);margin:0 0 8px}.subtitle{color:var(--muted);margin:-2px 0 12px}
-.card{background:var(--card);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);margin-bottom:12px}
-.card h3{margin:0 0 8px;color:var(--deep-700);font-size:16px}.row{display:flex;gap:10px;align-items:stretch}.col{flex:1}
-.btn{background:var(--deep);color:#fff;font-weight:700;border:none;border-radius:14px;padding:12px 14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 6px 14px rgba(11,58,43,.24)}.btn.secondary{background:#e8f7f5;color:#0e4333;box-shadow:none}.btn.ghost{background:#fff;color:var(--deep);border:1px solid #dfe7e5;box-shadow:none}.btn.full{width:100%}
-.nav{position:absolute;bottom:0;left:0;right:0;height:74px;background:#fff;border-top:1px solid #e6efec;display:flex;justify-content:space-around;align-items:center}
-.nav button{background:none;border:none;color:#556964;font-size:11px;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px;cursor:pointer;position:relative}
-.nav button.active{color:var(--deep)}.nav button.active::after{content:"";position:absolute;bottom:8px;width:28px;height:4px;background:var(--teal);border-radius:999px}
-.icon{font-size:18px}.label{font-size:12px;color:var(--muted)}.value{font-weight:800}.input{width:100%;padding:12px;border:1px solid #dfe7e5;border-radius:14px;background:#fff}
-.chips{display:flex;gap:8px;flex-wrap:wrap}.chip,.pill{padding:8px 10px;border-radius:999px;background:#eaf9f8;border:1px solid #d7f1ef;font-weight:700;color:#0e4333;cursor:pointer}
-.pill{background:#f0f5f3;border-color:#e3ece8;color:#2c4c41}.pill.on{background:#dcf8f4;border-color:#bfeee6}
-.ring{width:86px;height:86px;border-radius:50%;background:conic-gradient(var(--teal) var(--pct), #e6efec 0);display:grid;place-items:center;font-weight:800;color:#0f3d2e}
-.mini-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.dot{width:14px;height:14px;border-radius:4px;background:#e6efec}.dot.on{background:#1bc9c2}
-.badge{font-size:12px;color:#0f3d2e;background:#eaf9f8;border:1px solid #d7f1ef;padding:4px 8px;border-radius:999px}
-</style>
-</head>
+:root{{--deep:#0b3a2b;--teal:#1bc9c2;--bg:#f3f7f5;--card:#fff;--muted:#5d6c66;--radius:20px;--shadow:0 12px 28px rgba(11,58,43,.14);}}
+*{{box-sizing:border-box}}html,body{{margin:0;background:var(--bg);font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:#0a0e0d}}
+header{{background:var(--deep);color:#fff;padding:14px 16px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:10}}
+h1{{font-size:16px;margin:0;font-weight:800;letter-spacing:.2px}}.hint{{opacity:.8;font-size:12px}}
+.wrap{{max-width:1100px;margin:18px auto;padding:0 14px;display:grid;grid-template-columns:340px 1fr;gap:16px}}
+.panel{{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px}}
+.phone{{width:414px;max-width:min(100%,414px);height:820px;margin:auto;border:10px solid #0f0f0f;border-radius:34px;overflow:hidden;background:#111;position:relative}}
+.phone img{{display:block;width:100%;height:100%;object-fit:cover;background:#111}}
+.thumbs{{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}}
+.thumb{{display:flex;gap:8px;align-items:center;cursor:pointer;padding:8px;border-radius:12px;border:1px solid #e6efec;background:#fff}}
+.thumb:hover{{border-color:#cfe0db}}.thumb img{{width:56px;height:56px;object-fit:cover;border-radius:10px;border:1px solid #e6efec}}
+.title{{font-weight:800}}.muted{{color:var(--muted);font-size:12px}}
+.controls{{display:flex;gap:8px;margin-top:8px}}button{{background:var(--deep);color:#fff;border:none;border-radius:12px;padding:10px 12px;font-weight:800;cursor:pointer}}
+button.secondary{{background:#e8f7f5;color:#0e4333}}footer{{text-align:center;color:var(--muted);font-size:12px;padding:14px 0 24px}}
+@media(max-width:900px){{.wrap{{grid-template-columns:1fr}}.phone{{margin-top:10px}}}}
+</style></head>
 <body>
-<div class="phone">
-  <div class="appbar">NoorFast</div>
-
-  <!-- HOME -->
-  <div class="screen active" id="home">
-    <div class="title">Assalamu alaikum 👋</div>
-    <div class="subtitle">Make steady progress — one simple step at a time.</div>
-
-    <div class="card">
-      <h3>Prayer today</h3>
-      <div class="row" style="align-items:center">
-        <div class="ring" id="prayerRing" style="--pct:0%;">0/5</div>
-        <div class="col">
-          <div class="label">Tap when you’ve prayed</div>
-          <div class="chips" id="prayerPills">
-            <span class="pill" data-p="fajr">Fajr</span>
-            <span class="pill" data-p="dhuhr">Dhuhr</span>
-            <span class="pill" data-p="asr">Asr</span>
-            <span class="pill" data-p="maghrib">Maghrib</span>
-            <span class="pill" data-p="isha">Isha</span>
-          </div>
-          <div class="label" style="margin-top:8px;">Current streak: <b id="prayerStreak">0</b> days • Best: <b id="prayerBest">0</b></div>
-        </div>
-      </div>
-      <div class="row" style="margin-top:10px;align-items:center">
-        <div class="col">
-          <div class="label">7-day view</div>
-          <div class="mini-grid" id="prayerMini"></div>
-        </div>
-        <div style="display:flex;flex-direction:column;gap:8px">
-          <button class="btn secondary" id="skipBtn">Use skip day</button>
-          <div class="label">Skip tokens: <b id="skipTokens">1</b>/mo</div>
-        </div>
-      </div>
+<header><h1>NoorFast — Visual Mockups</h1><div class="hint">Click a thumbnail to preview</div></header>
+<div class="wrap">
+  <aside class="panel">
+    <div class="controls">
+      <button onclick="prev()">◀ Prev</button>
+      <button onclick="next()">Next ▶</button>
+      <button class="secondary" onclick="toggleFit()">Toggle fit</button>
     </div>
-
-    <div class="card">
-      <h3>Revert path</h3>
-      <div class="row" style="align-items:center">
-        <div class="ring" id="learnRing" style="--pct:0%;">0%</div>
-        <div class="col">
-          <div class="chips" id="learnCats">
-            <span class="chip on" data-cat="basic">Basic</span>
-            <span class="chip" data-cat="beginner">Beginner</span>
-            <span class="chip" data-cat="grow">Grow</span>
-          </div>
-          <div class="label" style="margin-top:8px;">Today’s step: <b id="todayStep">Practice Al-Fātiḥah once</b></div>
-          <div class="label">Streak: <b id="learnStreak">0</b> days • Best: <b id="learnBest">0</b></div>
-        </div>
-      </div>
-      <div class="row" style="margin-top:10px">
-        <button class="btn col" id="learnDone">Mark today done</button>
-        <button class="btn secondary col" onclick="show('learn')">Open lessons</button>
-      </div>
+    <div style="margin:10px 0 6px">Screens</div>
+    <div class="thumbs" id="thumbs"></div>
+  </aside>
+  <main class="panel" style="display:grid;place-items:center;">
+    <div class="phone"><img id="viewer" src="screens/" alt="Mockup"></div>
+    <div style="margin-top:10px;display:flex;gap:8px;align-items:center;justify-content:center;">
+      <span class="title" id="label">Home</span>
+      <span class="muted" id="path">screens/</span>
     </div>
-
-    <div class="card">
-      <h3>Badges</h3>
-      <div class="chips"><span class="badge">Prayer • 3 days</span><span class="badge">Learning • 3 days</span></div>
-      <div class="label" style="margin-top:8px">Collect gentle milestones; no leaderboards — just you vs yesterday 🌱</div>
-    </div>
-  </div>
-
-  <!-- LEARN -->
-  <div class="screen" id="learn">
-    <div class="title">Learn — Revert Mode</div>
-    <div class="subtitle">Clear, simple lessons with visuals.</div>
-
-    <div class="card">
-      <h3>Modules</h3>
-      <div class="row">
-        <div class="col"><div class="label">Aqīdah basics</div><div class="value">0/6</div></div>
-        <div class="col"><div class="label">Wudū’ (ablution)</div><div class="value">1/10</div></div>
-        <div class="col"><div class="label">Ṣalāh (prayer)</div><div class="value">2/18</div></div>
-      </div>
-      <div class="row" style="margin-top:10px">
-        <button class="btn col" onclick="alert('Starting today’s step…')">Start today’s step</button>
-        <button class="btn secondary col" onclick="show('salah')">Practice Salah</button>
-      </div>
-    </div>
-
-    <div class="card">
-      <h3>Practice Library</h3>
-      <div class="chips">
-        <span class="pill on">Al-Fātiḥah</span><span class="pill">Al-Ikhlāṣ</span><span class="pill">An-Nās</span>
-        <span class="pill">Al-Falaq</span><span class="pill">Al-Kawthar</span><span class="pill">At-Tīn</span>
-      </div>
-      <div class="row" style="margin-top:8px">
-        <button class="btn">Listen (slow)</button>
-        <button class="btn secondary" onclick="alert('Transliteration hidden')">Hide transliteration</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- SALAH COACH -->
-  <div class="screen" id="salah">
-    <div class="title">Salah Coach</div>
-    <div class="subtitle">Minimal (farḍ) by default • Show Sunnah details anytime.</div>
-
-    <div class="card">
-      <div class="row">
-        <div class="col">
-          <label class="label">Prayer</label>
-          <select class="input" id="prayerSelect" onchange="resetCoach()">
-            <option value="fajr">Fajr (2)</option>
-            <option value="dhuhr">Dhuhr (4)</option>
-            <option value="asr">Asr (4)</option>
-            <option value="maghrib">Maghrib (3)</option>
-            <option value="isha">Isha (4)</option>
-            <option value="witr">Witr (1–3)</option>
-          </select>
-        </div>
-        <div class="col">
-          <label class="label">Madhhab</label>
-          <select class="input" id="madhhabSelect">
-            <option value="general">General</option>
-            <option value="hanafi">Hanafi</option>
-            <option value="shafii">Shafi‘i</option>
-            <option value="maliki">Maliki</option>
-            <option value="hanbali">Hanbali</option>
-          </select>
-        </div>
-      </div>
-    </div>
-
-    <div class="card" id="coachStep">
-      <h3 id="stepTitle">Stand (Qiyām) — Rak‘ah 1</h3>
-      <div class="label">Farḍ actions</div>
-      <ul id="fardList"><li>Face Qiblah</li><li>Say Takbīr: “Allāhu Akbar”</li><li>Recite Sūrat al-Fātiḥah</li></ul>
-      <div class="label" style="margin-top:8px">Recitation</div>
-      <div style="border:1px dashed #dfe7e5;border-radius:12px;padding:10px;background:#f6fbfa">
-        <div><b>Arabic:</b> بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ …</div>
-        <div id="translit"><b>Transliteration:</b> bismi llāhi r‑raḥmāni r‑raḥīm …</div>
-        <div id="translate"><b>Translation:</b> In the name of Allah, the Most Merciful, the Most Compassionate…</div>
-        <div class="chips" style="margin-top:8px">
-          <button class="btn secondary" onclick="toggleTranslit()">Toggle transliteration</button>
-          <button class="btn secondary" onclick="toggleTrans()">Toggle translation</button>
-          <button class="btn" onclick="alert('Playing male voice…')">Play (male)</button>
-        </div>
-      </div>
-      <div class="chips" style="margin-top:10px">
-        <span class="badge">Opinions vary</span>
-        <button class="btn secondary" onclick="toggleSunnah()">Show Sunnah details</button>
-      </div>
-      <div id="sunnah" style="display:none;margin-top:8px">
-        <div class="label">Sunnah (optional)</div>
-        <ul><li>Place right hand over left on chest</li><li>After Fātiḥah, a short sūrah in Rak‘ahs 1–2</li></ul>
-      </div>
-      <div class="row" style="margin-top:10px">
-        <button class="btn col" onclick="prevCoach()">◀ Prev</button>
-        <button class="btn col" onclick="nextCoach()">Next ▶</button>
-      </div>
-      <div class="row" style="margin-top:8px">
-        <button class="btn full" onclick="checkInPrayer()">I prayed this prayer</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- SETTINGS -->
-  <div class="screen" id="settings">
-    <div class="title">Settings</div>
-    <div class="card">
-      <h3>Theme</h3>
-      <div class="chips">
-        <span class="chip on" data-theme="emerald">Emerald Mist</span>
-        <span class="chip" data-theme="night">Night</span>
-        <span class="chip" data-theme="ivory">Ivory & Teal</span>
-      </div>
-    </div>
-    <div class="card">
-      <h3>Day complete rules</h3>
-      <div class="label">Prayer day complete</div>
-      <div class="chips" id="rulePrayer">
-        <span class="chip on" data-rule="all5">All 5</span>
-        <span class="chip" data-rule="four5">4/5 (silver)</span>
-      </div>
-      <div class="label" style="margin-top:8px">Learning day complete</div>
-      <div class="chips" id="ruleLearn">
-        <span class="chip on" data-learn="beginner">Beginner (default)</span>
-        <span class="chip" data-learn="basic">Basic</span>
-        <span class="chip" data-learn="grow">Grow</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- NAV -->
-  <div class="nav">
-    <button id="nav-home" class="active" onclick="show('home')"><div class="icon">🏠</div><div>Home</div></button>
-    <button id="nav-learn" onclick="show('learn')"><div class="icon">📘</div><div>Learn</div></button>
-    <button id="nav-salah" onclick="show('salah')"><div class="icon">🕋</div><div>Salah</div></button>
-    <button id="nav-settings" onclick="show('settings')"><div class="icon">⚙️</div><div>Settings</div></button>
-  </div>
+  </main>
 </div>
-
+<footer>Settings → Pages → Deploy from a branch → <b>main</b> / <b>root</b>. Then open your Pages URL.</footer>
 <script>
-const screens=['home','learn','salah','settings'];const nav={home:'nav-home',learn:'nav-learn',salah:'nav-salah',settings:'nav-settings'};
-function show(id){screens.forEach(s=>document.getElementById(s).classList.remove('active'));document.getElementById(id).classList.add('active');Object.values(nav).forEach(n=>document.getElementById(n).classList.remove('active'));document.getElementById(nav[id]).classList.add('active');}
-
-const prayers=['fajr','dhuhr','asr','maghrib','isha'];let checked=new Set();let curStreak=0,bestStreak=0;
-const mini=document.getElementById('prayerMini');for(let i=0;i<7;i++){const d=document.createElement('div');d.className='dot';mini.appendChild(d);}
-function refreshPrayer(){const k=checked.size;const ring=document.getElementById('prayerRing');ring.style.setProperty('--pct',Math.round(k/5*100)+'%');ring.innerText=`${k}/5`;if(k===5&&!refreshPrayer.done){curStreak++;bestStreak=Math.max(bestStreak,curStreak);document.querySelectorAll('#prayerMini .dot')[curStreak%7].classList.add('on');refreshPrayer.done=true;}document.getElementById('prayerStreak').innerText=curStreak;document.getElementById('prayerBest').innerText=bestStreak;}
-document.getElementById('prayerPills').addEventListener('click',e=>{if(!e.target.dataset.p)return;const p=e.target.dataset.p;if(checked.has(p)){checked.delete(p);e.target.classList.remove('on');refreshPrayer.done=false;}else{checked.add(p);e.target.classList.add('on');}refreshPrayer();});
-document.getElementById('skipBtn').addEventListener('click',()=>{const el=document.getElementById('skipTokens');let t=parseInt(el.innerText,10);if(t>0&&curStreak>0){t--;curStreak++;bestStreak=Math.max(bestStreak,curStreak);el.innerText=t;refreshPrayer.done=true;refreshPrayer();}});
-
-let learnDone=false,learnStreak=0,learnBest=0;
-document.getElementById('learnDone').addEventListener('click',()=>{if(!learnDone){learnDone=true;learnStreak++;learnBest=Math.max(learnBest,learnStreak);document.getElementById('learnRing').style.setProperty('--pct','100%');document.getElementById('learnRing').innerText='100%';document.getElementById('learnStreak').innerText=learnStreak;document.getElementById('learnBest').innerText=learnBest;}});
-document.getElementById('learnCats').addEventListener('click',e=>{if(!e.target.dataset.cat)return;document.querySelectorAll('#learnCats .chip').forEach(x=>x.classList.remove('on'));e.target.classList.add('on');const c=e.target.dataset.cat;document.getElementById('todayStep').innerText=(c==='basic')?'Practice Al-Fātiḥah once':(c==='beginner'?'Read Fātiḥah + 1 short sūrah':'Read Fātiḥah + 2 short sūrahs');});
-
-const steps=[{t:'Stand (Qiyām)',f:['Face Qiblah','Say Takbīr: “Allāhu Akbar”','Recite Al‑Fātiḥah']},{t:'Bow (Rukū‘)',f:['Back level','“Subḥāna Rabbiyal‑ʿAẓīm” ×3']},{t:'Stand up',f:['“Samiʿa llāhu liman ḥamidah”','“Rabbanā laka l‑ḥamd”']},{t:'Prostrate (Sujūd)',f:['Forehead & nose on ground','“Subḥāna Rabbiyal‑Aʿlā” ×3']},{t:'Sit',f:['Sit with calmness']},{t:'Second Sujūd',f:['Prostrate again with calmness']},{t:'Tashahhud',f:['Sit and recite Tashahhud']},{t:'Salām',f:['End with Salām right & left']}];
-let idx=0,rak=1;function renderStep(){const s=steps[idx];document.getElementById('stepTitle').innerText=`${s.t} — Rak‘ah ${rak}`;const ul=document.getElementById('fardList');ul.innerHTML='';s.f.forEach(x=>{const li=document.createElement('li');li.textContent=x;ul.appendChild(li);});}
-function nextCoach(){idx++;if(idx>=steps.length){idx=0;rak++;}renderStep();}function prevCoach(){idx--;if(idx<0){idx=steps.length-1;rak=Math.max(1,rak-1);}renderStep();}
-function toggleSunnah(){const s=document.getElementById('sunnah');s.style.display=(s.style.display==='none'?'block':'none');}
-function toggleTranslit(){const e=document.getElementById('translit');e.style.display=(e.style.display==='none'?'block':'none');}
-function toggleTrans(){const e=document.getElementById('translate');e.style.display=(e.style.display==='none'?'block':'none');}
-function resetCoach(){idx=0;rak=1;renderStep();}
-function checkInPrayer(){document.querySelectorAll('#prayerPills .pill').forEach(p=>{p.classList.add('on');checked.add(p.dataset.p);});refreshPrayer();}
-renderStep();refreshPrayer();
+const screens = [];
+const labels = ["Welcome","Onboarding — About","Home","Fasts — List","Fast Form","AI Suhoor","AI Iftar","Hydration","Qibla & Mosques","Qur’an Log","Prayer Times","Settings","Ramadan Calendar","About"];
+let idx = 2; const thumbs=document.getElementById('thumbs'); const viewer=document.getElementById('viewer'); const label=document.getElementById('label'); const path=document.getElementById('path'); let contain=false;
+function set(i) { idx=i; const f=screens[idx]; viewer.src='screens/'+f; label.textContent=labels[idx]||f; path.textContent='screens/'+f; document.querySelectorAll('.thumb').forEach((t,k)=>t.style.borderColor=(k===idx?'#1bc9c2':'#e6efec')); }
+function prev() { set((idx-1+screens.length)%screens.length); }
+function next() { set((idx+1)%screens.length); }
+function toggleFit() { contain=!contain; viewer.style.objectFit=contain?'contain':'cover'; }
+screens.forEach((f,i)=>{ const el=document.createElement('div'); el.className='thumb'; el.onclick=()=>set(i); const img=document.createElement('img'); img.src='screens/'+f; const meta=document.createElement('div'); const t=document.createElement('div'); t.className='title'; t.textContent=labels[i]||f; const m=document.createElement('div'); m.className='muted'; m.textContent=f; meta.appendChild(t); meta.appendChild(m); el.appendChild(img); el.appendChild(meta); thumbs.appendChild(el); });
+if(screens.length>0) set(Math.min(idx, screens.length-1));
 </script>
-</body>
-</html>
+</body></html>
